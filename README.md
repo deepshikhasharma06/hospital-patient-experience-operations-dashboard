@@ -1,153 +1,173 @@
-# 🏥 Hospital Patient Experience & Operations Dashboard
+# Hospital Patient Experience & Operations Analytics
 
-### 📊 2026 Executive Dashboard | Healthcare Analytics | Data-Driven Decision Making
+## Project Overview
 
-An Excel-based healthcare analytics project designed to transform patient feedback into actionable hospital operational insights. This executive dashboard monitors patient experience, identifies negative feedback patterns, evaluates departmental performance, and highlights opportunities for operational improvement.
+This project analyses a synthetic hospital patient interaction dataset to identify patient experience signals, operational issues, department performance, and opportunities for improvement.
 
----
+The project aims to support hospital management through data analysis, machine learning, and interactive dashboard visualisation.
 
-## 🎯 Project Overview
+**Dataset:** Hospital_100_Patients_ML_Dataset.csv
 
-Patient experience is an important indicator of healthcare service quality and operational efficiency.
+**Records:** 100
 
-This project analyses **100 synthetic patient interactions** to identify service gaps, monitor patient feedback, evaluate departmental performance, and support evidence-informed management decisions.
+**Columns:** 29
 
-The dashboard provides hospital administrators with a consolidated view of patient experience and operational performance.
+**Scenarios:** 20
 
-## 📌 Key Performance Indicators
+**Variants:** 5 per scenario
 
-| Performance Indicator | Result |
+> Note: This is a synthetic educational dataset and does not represent real patients or actual hospital performance.
+
+## Project Files
+
+| File | Description |
+|---|---|
+| Hospital_100_Patients_ML_Dataset.csv | Hospital patient interaction dataset |
+| lab.docx | Project requirements and analysis |
+| README.md | Project documentation |
+
+## Dataset Description
+
+The dataset contains 100 synthetic hospital interaction records covering 20 different hospital operational scenarios.
+
+### Column Information
+
+1. Patient_ID
+2. Record_ID
+3. Record_Origin
+4. Interaction_Date
+5. Month_Num
+6. Quarter
+7. Day_of_Week
+8. Is_Weekend
+9. Interaction_Hour
+10. Shift
+11. Scenario
+12. Variant
+13. Main_Domain
+14. Sub_Category_1
+15. Sub_Category_2
+16. Responsible_Department
+17. Priority_Level
+18. Priority_Score
+19. Target_SLA_Minutes
+20. Nurse_Opening_Style
+21. Doctor_Opening_Style
+22. Dialogue_Word_Count
+23. Issue_Word_Count
+24. Patient_Informed_Flag
+25. Structured_Handover_Flag
+26. Issue_Summary_Text
+27. Suggested_Follow_Up_Text
+28. Patient_Experience_Signal
+29. Target_Is_Negative
+
+## Hospital Scenarios
+
+1. Delayed medication administration
+2. Patient call-bell response
+3. Discharge instructions clarification
+4. Missing allergy documentation
+5. Fall-risk precautions
+6. Delayed test result communication
+7. Room cleanliness concern
+8. Pain reassessment documentation
+9. Handover information gap
+10. Visitor policy confusion
+11. Equipment availability
+12. Dietary request mismatch
+13. Specimen collection delay
+14. Patient identity check
+15. Interpreter support request
+16. Noise complaint overnight
+17. Follow-up appointment confusion
+18. Ward transfer coordination
+19. Patient privacy concern
+20. Supply stock-out
+
+## Dataset Statistics
+
+| Metric | Value |
 |---|---:|
-| Total Patient Interactions | 100 |
-| Negative Experience Rate | 59% |
-| High-Priority Escalations | 55% |
-| Average Target SLA | 20.3 Minutes |
-| Patient Informed Rate | 88% |
-| Structured Handover Rate | 87% |
+| Total Records | 100 |
+| Total Columns | 29 |
+| Negative Experience Signals | 55 |
+| Neutral / Operational Signals | 45 |
+| High Priority Records | 55 |
+| Medium Priority Records | 45 |
+| Duplicate Patient IDs | 0 |
+| Duplicate Record IDs | 0 |
+| Missing Values | 90 |
 
-## 📈 Dashboard Features
+All missing values occur in the Sub_Category_2 column.
 
-### 1️⃣ Patient Experience Analysis
-- Negative vs. Neutral/Operational signal distribution.
-- Overall patient feedback monitoring.
-- Identification of patient experience patterns.
+## Department Distribution
 
-### 2️⃣ Quarterly Performance Monitoring
-- Q1–Q4 interaction comparison.
-- Quarterly negative feedback trends.
-- Monitoring of changes in patient experience.
+| Department | Records |
+|---|---:|
+| Nursing Operations | 20 |
+| Patient Relations & Admin | 15 |
+| Clinical Governance & HIM | 15 |
+| Diagnostics & Lab | 10 |
+| Care Coordination | 10 |
+| Biomedical & Supply Chain | 10 |
+| Environmental Services | 10 |
+| Pharmacy & Nursing | 5 |
+| Food & Nutrition Services | 5 |
 
-### 3️⃣ Hospital Shift Performance
-- Morning, afternoon, and evening comparisons.
-- Total cases versus negative and operational signals.
-- Identification of shift-level performance patterns.
+## Dashboard Features
 
-### 4️⃣ Departmental Workload Analysis
-Performance monitoring across:
-- Nursing Operations
-- Patient Relations & Administration
-- Clinical Governance & HIM
-- Environmental Services
-- Diagnostics & Laboratory
-- Biomedical & Supply Chain
-- Care Coordination
-- Food & Nutrition Services
-- Pharmacy & Nursing
+The proposed interactive dashboard includes:
 
-### 5️⃣ Top 10 Negative Patient Experience Scenarios
+- Total patient interaction KPI
+- Negative and neutral experience percentages
+- High-priority issue monitoring
+- Patient experience analysis
+- Department-wise performance analysis
+- Monthly and quarterly trends
+- Shift-wise operational analysis
+- Scenario-wise issue analysis
+- Priority distribution
+- Management recommendations
 
-Identification of recurring service-related concerns:
+## Data Validation
 
-- Specimen collection delays
-- Patient privacy concerns
-- Patient call-bell response
-- Handover information gaps
-- Follow-up appointment confusion
-- Delayed test-result communication
-- Delayed medication administration
-- Room cleanliness concerns
-- Overnight noise complaints
-- Dietary request mismatches
+The dataset was checked for:
 
-### 6️⃣ Department Operational Scorecard
+- Exactly 100 records.
+- Exactly 29 columns.
+- Unique Patient_ID and Record_ID values.
+- Five variants for each of the 20 scenarios.
+- Correct date-related calculations.
+- Consistent priority scores.
+- Correct machine learning target labels.
+- Missing values.
 
-A consolidated performance monitoring table featuring:
-
-- Total cases
-- Negative cases
-- Operational cases
-- Percentage of negative cases
-- High-priority cases
-- Average SLA (minutes)
-- Patient informed percentage
-- Structured handover percentage
-
-### 7️⃣ Executive Management Insights
-
-Converts analytical observations into recommended operational investigations.
-
-Examples:
-- Review peak-hour staffing and escalation coverage.
-- Investigate specimen collection and pharmacy turnaround delays.
-- Strengthen electronic handover documentation.
-- Improve patient communication and status updates.
-- Review housekeeping and service-response workflows.
-
----
-
-## 🔍 Interactive Dashboard Filters
-
-The dashboard includes filtering options for:
-
-- 📅 Quarter
-- 🏥 Department
-- 🕒 Shift
-- 🚨 Priority
-- 📊 Signal
-
-These filters support focused analysis of different hospital operational segments.
-
-## 🛠️ Tools & Technologies
+## Technologies Used
 
 - Microsoft Excel
-- Healthcare Data Analytics
-- KPI Development
+- Python
+- Pandas
+- Machine Learning
+- Data Analytics
 - Data Visualization
-- Patient Experience Analysis
-- Departmental Performance Monitoring
-- Operational Reporting
-- Management Decision Support
+- Prompt Engineering
 
-## 💡 Business Value
+## Python Usage
 
-The project demonstrates how structured patient feedback can support:
+```python
+import pandas as pd
 
-1. Identification of service-delivery gaps.
-2. Department-level performance monitoring.
-3. Recognition of recurring patient complaints.
-4. Monitoring of communication and handover compliance.
-5. Prioritization of operational improvement initiatives.
-6. Evidence-informed hospital management decisions.
+df = pd.read_csv("Hospital_100_Patients_ML_Dataset.csv")
 
-## 🚀 Future Scope
+print(df.head())
 
-- AI-powered patient feedback sentiment classification.
-- Automated complaint categorization.
-- Predictive identification of recurring service issues.
-- Real-time departmental performance monitoring.
-- Automated escalation alerts.
-- Integration with Hospital Information Systems (HIS).
+print(df.shape)
 
-## ⚠️ Dataset Disclaimer
+print(df.info())
 
-This project uses 100 synthetic patient interactions for educational and analytical demonstration. It does not contain actual patient records or represent the performance of a real hospital. Findings and recommendations require validation before application in real healthcare environments.
+print(df.isnull().sum())
 
----
+print(df["Patient_Experience_Signal"].value_counts())
 
-## 👩‍💻 Project Outcome
-
-**Transforming Patient Feedback into Actionable Healthcare Intelligence.**
-
-A practical demonstration of how healthcare analytics, performance monitoring, and structured reporting can help hospital administrators identify operational gaps and make better-informed decisions.
-
-⭐ *Healthcare Analytics | Patient Experience | Hospital Operations | Executive Decision Support*
+print(df["Responsible_Department"].value_counts())
